@@ -6,7 +6,7 @@ class KthLargest {
         this.k = k;
         pq = new PriorityQueue<>();
         for (int n : nums) {
-            pq.add(n);
+            pq.offer(n);
             if (pq.size() > k) {
                 pq.poll();
             }
@@ -15,7 +15,7 @@ class KthLargest {
     }
 
     public int add(int val) {
-        pq.add(val);
+        pq.offer(val);
         if (pq.size() > k) {
             pq.poll();
         }
